@@ -1,0 +1,16 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+x=np.linspace(10, 50, 9)
+print(x)
+y=x**2
+plt.plot(x, y)
+
+- np.linspace(start, end(include end), parts) --> basically devide the numbers between start and end, including end into equall 'parts'.
+== [10. 15. 20. 25. 30. 35. 40. 45. 50.]
+
+- plt.plot(x, y) --> takes x-axis and y-axis and plots a simple line graph between them.
+- plt.title("title") --> name for the graph
+- plt.xlable("x-axis") plt.ylable("y-axis") --> for the labling the axis
+- 
